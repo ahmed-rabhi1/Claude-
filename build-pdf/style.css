@@ -1,0 +1,43 @@
+@page { size: A4; margin: 18mm 16mm 20mm 16mm; }
+* { box-sizing: border-box; }
+body {
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  font-size: 10.5pt; line-height: 1.55; color: #1d1b19;
+  margin: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact;
+}
+header.cover {
+  background: #1d1b19; color: #f7f3ee; padding: 46mm 14mm 16mm;
+  margin: -18mm -16mm 8mm; page-break-after: always;
+  height: 240mm; box-sizing: border-box; position: relative;
+}
+.cover .kicker { letter-spacing: .18em; text-transform: uppercase; font-size: 9pt; color: #d9a77a; }
+.cover h1 { font-size: 40pt; line-height: 1.05; margin: 10mm 0 6mm; font-weight: 700; color: #f7f3ee; border: none; }
+.cover .sub { font-size: 13pt; color: #cfc6ba; max-width: 150mm; }
+.cover .meta { position: absolute; bottom: 16mm; left: 14mm; right: 14mm; font-size: 9pt; color: #9c9185; border-top: 1px solid #3a3530; padding-top: 4mm; }
+h1 { font-size: 22pt; margin: 0 0 4mm; color: #1d1b19; border-bottom: 2px solid #d9a77a; padding-bottom: 2mm; page-break-after: avoid; }
+h2 { font-size: 16pt; margin: 9mm 0 3mm; color: #1d1b19; page-break-after: avoid; }
+h3 { font-size: 12.5pt; margin: 6mm 0 2mm; color: #6b4a2e; page-break-after: avoid; }
+h2 + p, h3 + p { margin-top: 0; }
+p { margin: 0 0 3mm; }
+ul, ol { margin: 0 0 3mm 5mm; padding-left: 4mm; }
+li { margin-bottom: 1.2mm; }
+strong { color: #1d1b19; }
+a { color: #8a5a2b; text-decoration: none; word-break: break-all; }
+hr { border: none; border-top: 1px solid #e3dbd0; margin: 7mm 0; }
+table { width: 100%; border-collapse: collapse; margin: 3mm 0 5mm; font-size: 9pt; page-break-inside: auto; }
+thead { display: table-header-group; }
+tr { page-break-inside: avoid; }
+th { background: #1d1b19; color: #f7f3ee; text-align: left; padding: 2.2mm 2.5mm; font-weight: 600; }
+td { padding: 2.2mm 2.5mm; border-bottom: 1px solid #e3dbd0; vertical-align: top; }
+tbody tr:nth-child(even) td { background: #faf6f1; }
+code { font-family: "JetBrains Mono", "Courier New", monospace; font-size: 8.5pt; background: #f3ede5; padding: .3mm 1mm; border-radius: 2px; }
+pre {
+  background: #1d1b19; color: #efe7dc; padding: 4mm 4.5mm; border-radius: 3px;
+  border-left: 3px solid #d9a77a; font-size: 8.3pt; line-height: 1.45;
+  white-space: pre-wrap; word-wrap: break-word; page-break-inside: avoid; margin: 2mm 0 4mm;
+}
+pre code { background: none; color: inherit; padding: 0; font-size: inherit; }
+blockquote { margin: 3mm 0; padding: 2mm 4mm; border-left: 3px solid #d9a77a; background: #faf6f1; color: #5a4d40; }
+section.sources { font-size: 9pt; }
+section.sources ul { list-style: none; margin-left: 0; padding-left: 0; }
+section.sources li { padding-left: 4mm; text-indent: -4mm; margin-bottom: 1.6mm; }
